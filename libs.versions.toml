@@ -42,7 +42,7 @@ modMenu            = "7.1.0"
 accessories        = "1.1.0-beta.53+1.21.1"
 
 owoLib-fabric   = "0.12.15.4+1.21"
-owoLib-neoforge = "0.12.15-beta.5+1.21"
+owoLib-neoforge = "0.12.15.6-beta.1+1.21"
 
 fzzyConfig-fabric   = "0.7.6+1.21"
 fzzyConfig-neoforge = "0.7.6+1.21+neoforge"

@@ -1,0 +1,60 @@
+from importlib.resources import Package
+
+from hexdoc.plugin import (
+    HookReturn,
+    ModPlugin,
+    ModPluginImpl,
+    ModPluginWithBook,
+    hookimpl,
+)
+from typing_extensions import override
+
+import hexdoc_hexprog
+
+from .__gradle_version__ import FULL_VERSION, GRADLE_VERSION
+from .__version__ import PY_VERSION
+
+
+class HexprogPlugin(ModPluginImpl):
+    @staticmethod
+    @hookimpl
+    def hexdoc_mod_plugin(branch: str) -> ModPlugin:
+        return HexprogModPlugin(branch=branch)
+
+
+class HexprogModPlugin(ModPluginWithBook):
+    @property
+    @override
+    def modid(self) -> str:
+        return "hexprog"
+
+    @property
+    @override
+    def full_version(self) -> str:
+        return FULL_VERSION
+
+    @property
+    @override
+    def mod_version(self) -> str:
+        return GRADLE_VERSION
+
+    @property
+    @override
+    def plugin_version(self) -> str:
+        return PY_VERSION
+
+    @property
+    @override
+    def compat_minecraft_version(self) -> str:
+        return "1.21.1"
+
+    @override
+    def resource_dirs(self) -> HookReturn[Package]:
+        # lazy import: generated may not exist while it is being generated
+        from ._export import generated
+
+        return generated
+
+    @override
+    def jinja_template_root(self) -> tuple[Package, str]:
+        return hexdoc_hexprog, "_templates"

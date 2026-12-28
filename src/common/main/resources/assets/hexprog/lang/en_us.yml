@@ -5,19 +5,24 @@ hexprog:
         hexprog_spells:
           .: "Example Spells"
           congratulate: "Remove an entity from the stack, then congratulate them."
+          infuse: "Turns one $(l:items/amethyst)$(item)Amethyst Shard/$ lying on the ground into an $(item)Iron Ingot/$. The spell takes the shard's item entity, which must be within my range.$(br2)Costs ten $(l:items/amethyst)$(item)Amethyst Dust/$."
+          number_to_stack: "Takes a whole number and gives me a pattern that writes that number, so I don't have to work out the strokes myself."
       great_spells:
         hexprog_great_spells:
           .: "Example Great Spells"
-          "congratulate/great": "Same as $(l:patterns/spells/hexprog_spells#hexprog:congratulate)$(action)Congratulate/$, but as a great spell."
+          "congratulate/great": "Same as $(l:patterns/spells/hexprog_spells)$(action)Congratulate/$, but as a great spell."
 
 hexcasting:
   action:
+    "hexprog:infuse": "Infuse Iron"
+    "hexprog:number_to_stack": "Numerologist's Purification"
     "hexprog:congratulate" : "Congratulate Player"
     "hexprog:congratulate/great": "Great Congrats!"
 
     # use this to add shortened versions of pattern names if the full name won't fit in the ingame book
     # you don't need to add an entry for every pattern - the above value will be used as a default
     book:
+      "hexprog:number_to_stack": "Numerologist's Prfn."
       "hexprog:congratulate": "Congratulate"
 
 text:

@@ -16,7 +16,9 @@ object HexprogActions : HexprogRegistrar<ActionRegistryEntry>(
 ) {
     val INFUSE = make("infuse", HexDir.WEST, "eed", OpInfuse)
     val NUMBER_STACK = make("number_to_stack", HexDir.EAST, "aaqa", OpNumberPattern)
-    val SIGNATURE_PRINT = make("signature_print", HexDir.WEST, "qqqa", OpPrintSignature)
+
+    // THIS IS DEBUG I WILL KILL YOU IF THIS MAKES IT INTO RELEASE
+    val SIGNATURE_PRINT = make("print_signature", HexDir.WEST, "qqqa", OpPrintSignature)
 
     val GREAT_CONGRATULATE = make("congratulate/great", HexDir.EAST, "qwwqqqwwqwded", OpInfuse)
 

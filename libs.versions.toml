@@ -17,7 +17,6 @@ cloche = "0.19.7"
 
 fabric-loader         = "0.19.3"
 fabric-api            = "0.116.7"
-forgifiedFabricApi    = "0.116.7+2.2.4+1.21.1"
 
 neoforge = "21.1.266"
 
@@ -39,10 +38,6 @@ patchouli-neoforge  = "1.21.1-93-NEOFORGE"
 cardinalComponents = "6.1.3"
 clothConfig        = "15.0.130"
 modMenu            = "7.1.0"
-accessories        = "1.1.0-beta.53+1.21.1"
-
-owoLib-fabric   = "0.12.15.4+1.21"
-owoLib-neoforge = "0.12.15.6-beta.1+1.21"
 
 fzzyConfig-fabric   = "0.7.6+1.21"
 fzzyConfig-neoforge = "0.7.6+1.21+neoforge"
@@ -55,18 +50,15 @@ pkpcpbp = "0.2.0-pre-95"
 # hexdoc
 hexdoc-hexcasting = "0.11.3"
 
-
 [bundles]
 cardinalComponents = ["cardinalComponents-base", "cardinalComponents-entity", "cardinalComponents-item", "cardinalComponents-block"]
-hexcasting-fabric = ["hexcasting-fabric", "paucal-fabric", "patchouli-fabric", "clothConfig-fabric", "inline-fabric", "accessories-fabric"]
-hexcasting-neoforge = ["hexcasting-neoforge", "paucal-neoforge", "patchouli-neoforge", "clothConfig-neoforge", "inline-neoforge", "accessories-neoforge", "caelus-neoforge"]
+hexcasting-fabric = ["hexcasting-fabric", "paucal-fabric", "patchouli-fabric", "clothConfig-fabric", "inline-fabric", ]
+hexcasting-neoforge = ["hexcasting-neoforge", "paucal-neoforge", "patchouli-neoforge", "clothConfig-neoforge", "inline-neoforge", "caelus-neoforge"]
 
 [libraries]
 kotlin-stdlib = { module="org.jetbrains.kotlin:kotlin-stdlib-jdk8", version.ref="kotlin" }
 kotlin-fabric = { module="net.fabricmc:fabric-language-kotlin", version.ref="kotlin-fabric" }
 kotlin-forge  = { module="thedarkcolour:kotlinforforge-neoforge", version.ref="kotlin-forge" }
-
-forgifiedFabricApi = { module = "org.sinytra.forgified-fabric-api:forgified-fabric-api", version.ref = "forgifiedFabricApi" }
 
 hexcasting-common    = { module="at.petra-k.hexcasting:hexcasting-common-1.21.1", version.ref="hexcasting" }
 hexcasting-fabric    = { module="at.petra-k.hexcasting:hexcasting-fabric-1.21.1", version.ref="hexcasting" }
@@ -84,9 +76,6 @@ patchouli-xplat      = { module="vazkii.patchouli:Patchouli-xplat", version.ref=
 patchouli-fabric     = { module="vazkii.patchouli:Patchouli", version.ref="patchouli-fabric" }
 patchouli-neoforge   = { module="vazkii.patchouli:Patchouli", version.ref="patchouli-neoforge" }
 
-accessories-fabric   = { module="io.wispforest:accessories-fabric", version.ref="accessories" }
-accessories-neoforge = { module="io.wispforest:accessories-neoforge", version.ref="accessories" }
-
 cardinalComponents-base = { module="org.ladysnake.cardinal-components-api:cardinal-components-base", version.ref="cardinalComponents" }
 cardinalComponents-entity = { module="org.ladysnake.cardinal-components-api:cardinal-components-entity", version.ref="cardinalComponents" }
 cardinalComponents-item = { module="org.ladysnake.cardinal-components-api:cardinal-components-item", version.ref="cardinalComponents" }
@@ -102,9 +91,6 @@ inline-fabric    = { module="com.samsthenerd.inline:inline-fabric", version.ref=
 inline-neoforge  = { module="com.samsthenerd.inline:inline-neoforge", version.ref="inline" }
 
 caelus-neoforge = { module="com.illusivesoulworks.caelus:caelus-neoforge", version.ref="caelus-neoforge"}
-
-owoLib-fabric   = { module="io.wispforest:owo-lib", version.ref="owoLib-fabric"}
-owoLib-neoforge = { module="io.wispforest:owo-lib-neoforge", version.ref="owoLib-neoforge"}
 
 fzzyConfig-fabric = { module="me.fzzyhmstrs:fzzy_config", version.ref="fzzyConfig-fabric"}
 fzzyConfig-neoforge = { module="me.fzzyhmstrs:fzzy_config", version.ref="fzzyConfig-neoforge"}

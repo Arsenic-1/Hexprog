@@ -1,0 +1,34 @@
+modid = "hexprog"
+book = "hexcasting:thehexbook"
+default_lang = "en_us"
+
+resource_dirs = [  # top takes priority
+    "resources",
+    "../src/common/main/resources",
+    { modid="hexcasting" },
+    { modid="minecraft" },
+    { modid="hexdoc" },
+]
+export_dir = "src/hexdoc_hexprog/_export/generated"
+
+[template]
+icon = "icon.png"
+include = [
+    "hexprog",
+    "hexcasting",
+    "hexdoc",
+]
+
+[template.args]
+mod_name = "Hexprog"
+author = "Arsenic-1"
+show_landing_text = false
+
+[extra.hexcasting]
+# matches: make("name", HexDir.WEST, "qqq", ...) in HexprogActions.kt
+# "!Raw" means "don't apply variable interpolation to this value"
+_pattern_regex = { "!Raw"='make\(\s*"(?P<name>[a-z0-9_/]+)",\s*HexDir\.(?P<startdir>\w+),\s*"(?P<signature>[aqweds]+)"' }
+
+[[extra.hexcasting.pattern_stubs]]
+path = "../src/common/main/kotlin/net/arsenic/hexprog/registry/HexprogActions.kt"
+regex = "{^_pattern_regex}"

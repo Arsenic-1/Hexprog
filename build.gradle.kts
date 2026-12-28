@@ -48,14 +48,8 @@ repositories {
     // Mod Menu
     maven("https://maven.terraformersmc.com/releases")
 
-    // Forgified Fabric Api
-    maven("https://maven.su5ed.dev/releases")
-
     // Caelus
     maven("https://maven.theillusivec4.top/")
-
-    // Accessories, oωo Lib
-    maven("https://maven.wispforest.io/releases")
 
     maven("https://jitpack.io")
 
@@ -90,7 +84,6 @@ cloche {
 
     common {
         accessWideners.from(file("src/common/hexprog.accesswidener"))
-        mixins.from(file("src/common/hexprog.mixins.json"))
 
         mappings {
             official()
@@ -116,7 +109,6 @@ cloche {
         loaderVersion = libs.versions.fabric.loader
         minecraftVersion = libs.versions.minecraft
 
-        mixins.from(file("src/fabric/1.21.1/hexprog-fabric.mixins.json"))
         includedClient()
         data()
 
@@ -139,7 +131,6 @@ cloche {
             modRuntimeOnly(libs.architectury.fabric)
 
             modImplementation(libs.modMenu)
-            modImplementation(libs.owoLib.fabric)
             modImplementation(libs.fzzyConfig.fabric)
         }
 
@@ -157,10 +148,6 @@ cloche {
                 adapter = "kotlin"
             }
             dependencies {
-                dependency {
-                    modId = "owo"
-                    version(libs.versions.owoLib.fabric.get())
-                }
                 dependency {
                     modId = "fzzy_config"
                     version(libs.versions.fzzyConfig.fabric.get())
@@ -180,7 +167,6 @@ cloche {
         loaderVersion = libs.versions.neoforge
         minecraftVersion = libs.versions.minecraft
 
-        mixins.from(file("src/neoforge/1.21.1/hexprog-neoforge.mixins.json"))
         data()
 
         mappings {
@@ -189,7 +175,6 @@ cloche {
         }
 
         dependencies {
-            modImplementation(libs.forgifiedFabricApi)
             modImplementation(libs.kotlin.forge)
 
             // hex casting and dependencies
@@ -198,16 +183,11 @@ cloche {
             }
             modRuntimeOnly(libs.architectury.neoforge)
 
-            modImplementation(libs.owoLib.neoforge)
             modImplementation(libs.fzzyConfig.neoforge)
         }
 
         metadata {
             dependencies {
-                dependency {
-                    modId = "owo"
-                    version(libs.versions.owoLib.neoforge.get())
-                }
                 dependency {
                     modId = "fzzy_config"
                     version(libs.versions.fzzyConfig.neoforge.get())
@@ -241,7 +221,6 @@ tasks.withType<KotlinCompile>().configureEach {
 yamlang {
     targetSourceSets = listOf(sourceSets["fabric1211"], sourceSets["neoforge1211"])
     inputDir = "assets/hexprog/lang"
-    owolibRichTranslations = true
 }
 tasks.named("runFabric1211Data").configure {
     dependsOn(tasks.named("yamlangConvertFabric1211Resources"))

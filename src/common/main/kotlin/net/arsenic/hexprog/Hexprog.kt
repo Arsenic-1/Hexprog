@@ -4,7 +4,6 @@ import net.arsenic.hexprog.config.HexprogConfigs
 import net.minecraft.resources.ResourceLocation
 import org.apache.logging.log4j.LogManager
 import org.apache.logging.log4j.Logger
-import net.arsenic.hexprog.networking.HexprogNetworking
 import net.arsenic.hexprog.registry.HexprogActions
 
 object Hexprog {
@@ -22,7 +21,6 @@ object Hexprog {
         initRegistries(
             HexprogActions,
         )
-        HexprogNetworking.init()
         HexprogConfigs.init()
     }
 

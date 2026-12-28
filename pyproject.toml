@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling", "hatch-gradle-version>=0.9.8"]
+build-backend = "hatchling.build"
+
+[project]
+name = "hexdoc-hexprog"
+description = "Hexprog addon for Hex Casting"
+readme = "doc/README.md"
+authors = [{ name = "Arsenic-1" }]
+keywords = ["hexdoc"]
+requires-python = ">=3.12"
+dynamic = ["version"]
+dependencies = [
+    "hexdoc>=2.0rc1,<3",
+    "hexdoc-minecraft~=1.21.1.2.0",
+    "hexdoc-hexcasting",
+]
+
+[project.urls]
+Homepage = "https://arsenic-1.github.io/hexprog"
+Source = "https://github.com/Arsenic-1/hexprog"
+
+# built by doc/setup-hexcasting.sh
+[tool.uv.sources]
+hexdoc-hexcasting = { path = ".hexdoc-hexcasting" }
+
+[tool.hatch.version]
+scheme = "gradle"
+source = "gradle-properties"
+py-path = "doc/src/hexdoc_hexprog/__version__.py"
+key = "modVersion"
+
+[tool.hatch.build]
+only-include = ["doc/src/hexdoc_hexprog", "gradle.properties"]
+artifacts = [
+    "/doc/src/hexdoc_hexprog/_export/generated",
+    "/doc/src/hexdoc_hexprog/__gradle_version__.py",
+]
+
+[tool.hatch.build.targets.wheel]
+sources = ["doc/src"]
+
+[project.entry-points.hexdoc]
+hexprog = "hexdoc_hexprog._hooks:HexprogPlugin"

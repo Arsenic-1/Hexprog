@@ -83,7 +83,7 @@ cloche {
     }
 
     common {
-        accessWideners.from(file("src/common/hexprog.accesswidener"))
+        accessWideners.from(file("Common/src/main/resources/hexprog.accesswidener"))
 
         mappings {
             official()
@@ -136,15 +136,15 @@ cloche {
 
         metadata {
             entrypoint("main") {
-                value = "net.arsenic.hexprog.FabricHexprog"
+                value = "net.arsenic.hexprog.fabric.FabricHexprogInitializer"
                 adapter = "kotlin"
             }
             entrypoint("client") {
-                value = "net.arsenic.hexprog.client.FabricHexprogClient"
+                value = "net.arsenic.hexprog.fabric.FabricHexprogClientInitializer"
                 adapter = "kotlin"
             }
             entrypoint("fabric-datagen") {
-                value = "net.arsenic.hexprog.datagen.FabricHexprogDatagen"
+                value = "net.arsenic.hexprog.fabric.datagen.HexprogFabricDataGenerators"
                 adapter = "kotlin"
             }
             dependencies {
@@ -202,6 +202,23 @@ cloche {
             data()
         }
     }
+}
+
+// HexMod-style layout: Common/, Fabric/ and Neoforge/ module folders
+val moduleSourceDirs = mapOf(
+    "main" to "Common/src/main",
+    "test" to "Common/src/test",
+    "fabric1211" to "Fabric/src/main",
+    "neoforge1211" to "Neoforge/src/main",
+)
+sourceSets.configureEach {
+    val dir = moduleSourceDirs[name] ?: return@configureEach
+    java.srcDir("$dir/java")
+    resources.srcDir("$dir/resources")
+}
+kotlin.sourceSets.configureEach {
+    val dir = moduleSourceDirs[name] ?: return@configureEach
+    kotlin.srcDir("$dir/java")
 }
 
 tasks.withType<KotlinCompile>().configureEach {

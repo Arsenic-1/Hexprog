@@ -1,0 +1,7 @@
+{
+  "name": "hexprog.book.patterns.great_spells.hexprog_great_spells",
+  "category": "hexcasting:patterns/great_spells",
+  "icon": "minecraft:birch_sign",
+  "advancement": "hexcasting:root",
+  "pages": []
+}

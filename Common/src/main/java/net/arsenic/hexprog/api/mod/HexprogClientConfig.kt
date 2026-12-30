@@ -1,0 +1,11 @@
+package net.arsenic.hexprog.api.mod
+
+import me.fzzyhmstrs.fzzy_config.config.Config
+import net.arsenic.hexprog.Hexprog
+
+// guide: https://moddedmc.wiki/en/project/fzzy-config/latest/docs/config-design/New-Configs#2-config-creation
+class HexprogClientConfig : Config(Hexprog.id("client_config")) {
+
+    var testValue = 2.0
+
+}

@@ -4,7 +4,7 @@ default_lang = "en_us"
 
 resource_dirs = [  # top takes priority
     "resources",
-    "../src/common/main/resources",
+    "../Common/src/main/resources",
     { modid="hexcasting" },
     { modid="minecraft" },
     { modid="hexdoc" },
@@ -30,5 +30,5 @@ show_landing_text = false
 _pattern_regex = { "!Raw"='make\(\s*"(?P<name>[a-z0-9_/]+)",\s*HexDir\.(?P<startdir>\w+),\s*"(?P<signature>[aqweds]+)"' }
 
 [[extra.hexcasting.pattern_stubs]]
-path = "../src/common/main/kotlin/net/arsenic/hexprog/registry/HexprogActions.kt"
+path = "../Common/src/main/java/net/arsenic/hexprog/common/lib/hex/HexprogActions.kt"
 regex = "{^_pattern_regex}"

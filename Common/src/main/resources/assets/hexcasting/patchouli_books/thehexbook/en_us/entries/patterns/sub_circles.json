@@ -1,0 +1,54 @@
+{
+  "name": "hexprog.book.patterns.sub_circles",
+  "category": "hexcasting:patterns",
+  "icon": "hexprog:directrix/nitwit",
+  "advancement": "hexcasting:enlightenment",
+  "entry_color": "54398a",
+  "sortnum": 14,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "hexprog.book.patterns.sub_circles.nitwit_directrix"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "op_id": "hexprog:circle/copy_parent_stack",
+      "anchor": "hexprog:circle/copy_parent_stack",
+      "input": "",
+      "output": "many",
+      "text": "hexprog.book.patterns.sub_circles.copy_parent_stack"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "op_id": "hexprog:circle/sub_pos",
+      "anchor": "hexprog:circle/sub_pos",
+      "input": "",
+      "output": "vec",
+      "text": "hexprog.book.patterns.sub_circles.sub_pos"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "op_id": "hexprog:circle/sub_dir",
+      "anchor": "hexprog:circle/sub_dir",
+      "input": "",
+      "output": "vec",
+      "text": "hexprog.book.patterns.sub_circles.sub_dir"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "op_id": "hexprog:circle/sub_bounds/min",
+      "anchor": "hexprog:circle/sub_bounds/min",
+      "input": "",
+      "output": "vec",
+      "text": "hexprog.book.patterns.sub_circles.sub_min"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "op_id": "hexprog:circle/sub_bounds/max",
+      "anchor": "hexprog:circle/sub_bounds/max",
+      "input": "",
+      "output": "vec",
+      "text": "hexprog.book.patterns.sub_circles.sub_max"
+    }
+  ]
+}

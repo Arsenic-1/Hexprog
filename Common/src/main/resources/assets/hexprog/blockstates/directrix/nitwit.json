@@ -1,0 +1,50 @@
+{
+  "variants": {
+    "energized=false,facing=north": {
+      "model": "hexprog:block/circle/directrix/nitwit/dim"
+    },
+    "energized=false,facing=east": {
+      "model": "hexprog:block/circle/directrix/nitwit/dim",
+      "y": 90
+    },
+    "energized=false,facing=south": {
+      "model": "hexprog:block/circle/directrix/nitwit/dim",
+      "y": 180
+    },
+    "energized=false,facing=west": {
+      "model": "hexprog:block/circle/directrix/nitwit/dim",
+      "y": 270
+    },
+    "energized=false,facing=up": {
+      "model": "hexprog:block/circle/directrix/nitwit/dim",
+      "x": 270
+    },
+    "energized=false,facing=down": {
+      "model": "hexprog:block/circle/directrix/nitwit/dim",
+      "x": 90
+    },
+    "energized=true,facing=north": {
+      "model": "hexprog:block/circle/directrix/nitwit/lit"
+    },
+    "energized=true,facing=east": {
+      "model": "hexprog:block/circle/directrix/nitwit/lit",
+      "y": 90
+    },
+    "energized=true,facing=south": {
+      "model": "hexprog:block/circle/directrix/nitwit/lit",
+      "y": 180
+    },
+    "energized=true,facing=west": {
+      "model": "hexprog:block/circle/directrix/nitwit/lit",
+      "y": 270
+    },
+    "energized=true,facing=up": {
+      "model": "hexprog:block/circle/directrix/nitwit/lit",
+      "x": 270
+    },
+    "energized=true,facing=down": {
+      "model": "hexprog:block/circle/directrix/nitwit/lit",
+      "x": 90
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "hexprog:block/circle/directrix/nitwit/child_lit",
+    "south": "hexprog:block/circle/directrix/nitwit/parent_lit",
+    "east": "hexprog:block/circle/directrix/nitwit/side_lit",
+    "west": "hexprog:block/circle/directrix/nitwit/side_lit",
+    "up": "hexprog:block/circle/directrix/nitwit/side_lit",
+    "down": "hexprog:block/circle/directrix/nitwit/side_lit",
+    "particle": "hexprog:block/circle/directrix/nitwit/side_lit"
+  }
+}

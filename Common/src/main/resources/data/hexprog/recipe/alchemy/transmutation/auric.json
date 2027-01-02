@@ -1,0 +1,13 @@
+{
+  "type": "hexprog:transmute",
+  "catalyst": {
+    "ingredient": [
+      {
+        "item": "minecraft:gold_ingot"
+      }
+    ]
+  },
+  "property": "auric",
+  "dust": 1,
+  "tuning": "acos(cos(atan2(in1.z - impetus.z, in1.x - impetus.x) - atan2(catalyst.z - impetus.z, catalyst.x - impetus.x)))"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "hexprog:transmute",
+  "catalyst": {
+    "ingredient": [
+      {
+        "item": "minecraft:blaze_rod"
+      },
+      {
+        "item": "minecraft:blaze_powder"
+      }
+    ]
+  },
+  "property": "pyrokinetic",
+  "dust": 1,
+  "tuning": "dot(norm(in1 - impetus), norm(catalyst - impetus))"
+}

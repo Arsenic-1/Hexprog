@@ -6,6 +6,8 @@ import net.arsenic.hexprog.common.lib.HexprogDataComponents
 import net.arsenic.hexprog.common.lib.HexprogItems
 import net.arsenic.hexprog.common.lib.hex.HexprogActions
 import net.arsenic.hexprog.common.lib.hex.HexprogImageComponents
+import net.arsenic.hexprog.common.lib.recipe.HexprogRecipeSerializers
+import net.arsenic.hexprog.common.lib.recipe.HexprogRecipeTypes
 import net.arsenic.hexprog.xplat.initRegistries
 import net.minecraft.resources.ResourceLocation
 import org.apache.logging.log4j.LogManager
@@ -27,6 +29,8 @@ object Hexprog {
             HexprogBlocks,
             HexprogItems,
             HexprogActions,
+            HexprogRecipeSerializers,
+            HexprogRecipeTypes,
         )
         HexprogConfigs.init()
     }

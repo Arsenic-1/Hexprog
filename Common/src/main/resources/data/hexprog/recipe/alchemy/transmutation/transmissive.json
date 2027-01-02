@@ -1,0 +1,16 @@
+{
+  "type": "hexprog:transmute",
+  "catalyst": {
+    "ingredient": [
+      {
+        "item": "minecraft:copper_ingot"
+      },
+      {
+        "item": "minecraft:raw_iron"
+      }
+    ]
+  },
+  "property": "transmissive",
+  "dust": 1,
+  "tuning": "vec(cos(atan2(catalyst.z - in1.z, catalyst.x - in1.x)), 0, sin(atan2(catalyst.z - in1.z, catalyst.x - in1.x)))"
+}

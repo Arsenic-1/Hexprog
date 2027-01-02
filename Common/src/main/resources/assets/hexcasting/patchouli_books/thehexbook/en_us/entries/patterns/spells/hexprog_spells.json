@@ -1,40 +1,60 @@
 {
   "name": "hexprog.book.patterns.spells.hexprog_spells",
   "category": "hexcasting:patterns/spells",
-  "icon": "minecraft:spruce_sign",
+  "icon": "minecraft:ender_eye",
   "advancement": "hexcasting:root",
   "pages": [
     {
       "type": "hexcasting:pattern",
-      "op_id": "hexprog:infuse",
-      "anchor": "hexprog:infuse",
-      "input": "entity",
+      "op_id": "hexprog:alchemical/infuse",
+      "anchor": "hexprog:alchemical/infuse",
+      "input": "[entity], [entity]",
       "output": "",
       "text": "hexprog.book.patterns.spells.hexprog_spells.infuse"
     },
     {
       "type": "hexcasting:pattern",
-      "op_id": "hexprog:number_to_stack",
-      "anchor": "hexprog:number_to_stack",
-      "input": "num",
-      "output": "pattern",
-      "text": "hexprog.book.patterns.spells.hexprog_spells.number_to_stack"
-    },
-    {
-      "type": "hexcasting:pattern",
-      "op_id": "hexprog:transmute/apply",
-      "anchor": "hexprog:transmute/apply",
-      "input": "entity, num, num",
+      "op_id": "hexprog:alchemical/transmute",
+      "anchor": "hexprog:alchemical/transmute",
+      "input": "entity, entity, num|vec, num",
       "output": "",
-      "text": "hexprog.book.patterns.spells.hexprog_spells.transmute_apply"
+      "text": "hexprog.book.patterns.spells.hexprog_spells.transmute_apply.1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "hexprog.book.patterns.spells.hexprog_spells.transmute_apply.2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "hexprog.book.patterns.spells.hexprog_spells.transmute_apply.3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "hexprog.book.patterns.spells.hexprog_spells.transmute_apply.4"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "hexprog.book.patterns.spells.hexprog_spells.transmute_apply.5"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "hexprog.book.patterns.spells.hexprog_spells.transmute_apply.6"
     },
     {
       "type": "hexcasting:pattern",
-      "op_id": "hexprog:transmute/check",
-      "anchor": "hexprog:transmute/check",
-      "input": "entity, num",
-      "output": "bool",
-      "text": "hexprog.book.patterns.spells.hexprog_spells.transmute_check"
+      "op_id": "hexprog:alchemical/distillation",
+      "anchor": "hexprog:alchemical/distillation",
+      "input": "entity",
+      "output": "",
+      "text": "hexprog.book.patterns.spells.hexprog_spells.distillation"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "op_id": "hexprog:alchemical/synthesis",
+      "anchor": "hexprog:alchemical/synthesis",
+      "input": "[entity]",
+      "output": "",
+      "text": "hexprog.book.patterns.spells.hexprog_spells.synthesis"
     }
   ]
 }

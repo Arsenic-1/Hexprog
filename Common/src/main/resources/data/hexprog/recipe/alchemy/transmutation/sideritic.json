@@ -1,0 +1,11 @@
+{
+  "type": "hexprog:transmute",
+  "catalyst": {
+    "ingredient": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "property": "sideritic",
+  "dust": 1,
+  "tuning": "vec(cos(atan2((in1.z + catalyst.z)/2 - impetus.z, (in1.x + catalyst.x)/2 - impetus.x)), 0, sin(atan2((in1.z + catalyst.z)/2 - impetus.z, (in1.x + catalyst.x)/2 - impetus.x)))"
+}

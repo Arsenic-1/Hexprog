@@ -1,44 +1,29 @@
 package net.arsenic.hexprog.common.casting.actions.spells
 
-import at.petrak.hexcasting.api.casting.ParticleSpray
-import at.petrak.hexcasting.api.casting.RenderedSpell
 import at.petrak.hexcasting.api.casting.castables.SpellAction
 import at.petrak.hexcasting.api.casting.eval.CastingEnvironment
-import at.petrak.hexcasting.api.casting.getItemEntity
 import at.petrak.hexcasting.api.casting.iota.Iota
 import at.petrak.hexcasting.api.casting.mishaps.MishapBadItem
-import at.petrak.hexcasting.api.misc.MediaConstants
-import net.minecraft.core.registries.BuiltInRegistries
-import net.minecraft.resources.ResourceLocation
-import net.minecraft.world.entity.item.ItemEntity
-import net.minecraft.world.item.ItemStack
-import net.minecraft.world.item.Items
+import net.arsenic.hexprog.common.lib.HexprogDataComponents
+import net.arsenic.hexprog.common.misc.AlchemyProcess
+import net.arsenic.hexprog.common.misc.Value
 
-object OpInfuse : SpellAction {
-    override val argc = 1
+object OpInfuse : TunableSpell(2) {
+    override fun execute(
+        args: List<Iota>,
+        env: CastingEnvironment,
+        argc: Int,
+        tuning: Value?,
+    ): SpellAction.Result {
+        val transmuted = AlchemyCasting.itemList(args, env, 0, argc)
+        val others = AlchemyCasting.itemList(args, env, 1, argc)
 
-    override fun execute(args: List<Iota>, env: CastingEnvironment): SpellAction.Result {
-        val target = args.getItemEntity(env.world, 0, argc)
-        env.assertEntityInRange(target)
-        if (!target.item.`is`(Items.AMETHYST_SHARD)) {
-            throw MishapBadItem.of(target, "amethyst shard")
+        val now = env.world.gameTime
+        for (target in transmuted) {
+            val active = target.item.get(HexprogDataComponents.ALCHEMICAL_PROPERTIES.value)?.active(now)
+            if (active.isNullOrEmpty()) throw MishapBadItem.of(target, "hexprog.transmuted")
         }
 
-        return SpellAction.Result(
-            Spell(target),
-            MediaConstants.DUST_UNIT * 10,
-            listOf(ParticleSpray.cloud(target.position().add(0.0, target.eyeHeight / 2.0, 0.0), 1.0))
-        )
-    }
-
-    private data class Spell(val target: ItemEntity) : RenderedSpell {
-        override fun cast(env: CastingEnvironment) {
-            val result = BuiltInRegistries.ITEM.get(
-                ResourceLocation.parse("minecraft:iron_ingot"))
-            target.item.shrink(1)
-            if (target.item.isEmpty) target.discard()
-            env.world.addFreshEntity(ItemEntity(
-                env.world, target.x, target.y, target.z, ItemStack(result)))
-        }
+        return AlchemyCasting.craft(env, AlchemyProcess.INFUSE, transmuted + others, tuning)
     }
 }

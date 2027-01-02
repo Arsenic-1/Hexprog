@@ -1,0 +1,13 @@
+{
+  "type": "hexprog:transmute",
+  "catalyst": {
+    "ingredient": [
+      {
+        "item": "minecraft:copper_ingot"
+      }
+    ]
+  },
+  "property": "conductivity",
+  "dust": 1,
+  "tuning": "atan2(catalyst.z - in1.z, catalyst.x - in1.x)"
+}

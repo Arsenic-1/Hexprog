@@ -1,0 +1,11 @@
+{
+  "type": "hexprog:transmute",
+  "catalyst": {
+    "ingredient": {
+      "item": "minecraft:breeze_rod"
+    }
+  },
+  "property": "aerokinetic",
+  "dust": 1,
+  "tuning": "cross(norm(in1 - impetus), norm(catalyst - impetus))"
+}

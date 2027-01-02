@@ -1,0 +1,16 @@
+{
+  "type": "hexprog:transmute",
+  "catalyst": {
+    "ingredient": [
+      {
+        "item": "minecraft:blaze_rod"
+      },
+      {
+        "item": "minecraft:blaze_powder"
+      }
+    ]
+  },
+  "property": "volatility",
+  "dust": 1,
+  "tuning": "acos(max(-1, min(1, dot(norm(vec(in1.x - impetus.x, 0, in1.z - impetus.z)), norm(vec(catalyst.x - impetus.x, 0, catalyst.z - impetus.z))))))"
+}

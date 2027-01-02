@@ -17,8 +17,7 @@ data class CircleCallStack<S, D, C>(val frames: List<CircleFrame<S, D, C>> = emp
         val top = parent
         if (top != null && top.site == site && top.calledFrom != enteredFrom) return CircleRoute.RETURN
 
-        val latest = frames.lastOrNull { it.site == site }
-        return if (latest != null && latest.calledFrom != enteredFrom) CircleRoute.CROSSED
+        return if (frames.any { it.site == site }) CircleRoute.CROSSED
         else CircleRoute.CALL
     }
 

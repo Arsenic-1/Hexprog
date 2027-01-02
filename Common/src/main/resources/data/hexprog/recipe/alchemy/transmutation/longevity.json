@@ -1,0 +1,11 @@
+{
+  "type": "hexprog:transmute",
+  "catalyst": {
+    "ingredient": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "property": "longevity",
+  "dust": 1,
+  "tuning": "abs(atan2(in1.z - impetus.z, in1.x - impetus.x) - atan2(catalyst.z - impetus.z, catalyst.x - impetus.x))"
+}

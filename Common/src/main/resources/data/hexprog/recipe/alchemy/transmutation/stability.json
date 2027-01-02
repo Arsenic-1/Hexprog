@@ -1,0 +1,11 @@
+{
+  "type": "hexprog:transmute",
+  "catalyst": {
+    "ingredient": {
+      "item": "minecraft:breeze_rod"
+    }
+  },
+  "property": "stability",
+  "dust": 1,
+  "tuning": "atan2((in1.z + catalyst.z)/2 - impetus.z, (in1.x + catalyst.x)/2 - impetus.x)"
+}

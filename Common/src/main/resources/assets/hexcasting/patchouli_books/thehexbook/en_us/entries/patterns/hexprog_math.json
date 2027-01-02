@@ -1,0 +1,18 @@
+{
+  "name": "hexprog.entry.math",
+  "category": "hexcasting:patterns",
+  "icon": "minecraft:blaze_rod",
+  "sortnum": 2,
+  "read_by_default": true,
+  "advancment": "hexcasting:root",
+  "pages": [
+    {
+      "type": "hexcasting:pattern",
+      "op_id": "hexprog:number_to_stack",
+      "anchor": "hexprog:number_to_stack",
+      "input": "num",
+      "output": "pattern",
+      "text": "hexprog.book.patterns.spells.hexprog_spells.number_to_stack"
+    }
+  ]
+}

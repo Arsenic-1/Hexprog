@@ -1,0 +1,11 @@
+{
+  "type": "hexprog:transmute",
+  "catalyst": {
+    "ingredient": {
+      "item": "minecraft:echo_shard"
+    }
+  },
+  "property": "reverberating",
+  "dust": 1,
+  "tuning": "vec(cos(abs(atan2(in1.z - impetus.z, in1.x - impetus.x) - atan2(catalyst.z - impetus.z, catalyst.x - impetus.x))), 0, sin(abs(atan2(in1.z - impetus.z, in1.x - impetus.x) - atan2(catalyst.z - impetus.z, catalyst.x - impetus.x))))"
+}

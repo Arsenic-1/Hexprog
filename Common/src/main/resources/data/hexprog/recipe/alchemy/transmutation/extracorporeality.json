@@ -1,0 +1,11 @@
+{
+  "type": "hexprog:transmute",
+  "catalyst": {
+    "ingredient": {
+      "item": "minecraft:amethyst_shard"
+    }
+  },
+  "property": "extracorporeality",
+  "dust": 1,
+  "tuning": "atan2(catalyst.z - in1.z, catalyst.x - in1.x)"
+}

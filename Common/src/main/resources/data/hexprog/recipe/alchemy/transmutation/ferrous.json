@@ -1,0 +1,13 @@
+{
+  "type": "hexprog:transmute",
+  "catalyst": {
+    "ingredient": [
+      {
+        "item": "minecraft:iron_ingot"
+      }
+    ]
+  },
+  "property": "ferrous",
+  "dust": 1,
+  "tuning": "atan(sqrt((catalyst.x - in1.x)^2 + (catalyst.z - in1.z)^2))"
+}

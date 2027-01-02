@@ -1,0 +1,11 @@
+{
+  "type": "hexprog:transmute",
+  "catalyst": {
+    "ingredient": {
+      "item": "minecraft:ender_pearl"
+    }
+  },
+  "property": "spatiality",
+  "dust": 1,
+  "tuning": "vec(cos(atan2(in1.z - impetus.z, in1.x - impetus.x)), 0, sin(atan2(in1.z - impetus.z, in1.x - impetus.x))) * max(-1, min(1, dot(norm(in1 - impetus), norm(catalyst - impetus))))"
+}

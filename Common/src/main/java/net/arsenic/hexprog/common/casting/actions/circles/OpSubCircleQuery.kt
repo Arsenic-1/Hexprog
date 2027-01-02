@@ -17,7 +17,7 @@ import net.minecraft.core.Direction
 import net.minecraft.server.level.ServerLevel
 import net.minecraft.world.phys.Vec3
 
-// Get pos, facing direction, lower and upper corner of a sub circle
+// Get pos (directrix), facing direction (directrix), lower and upper corner of a sub circle
 class OpSubCircleQuery(private val query: Query) : Action {
     enum class Query { POSITION, FACING, LOWER_NORTH_WEST, UPPER_SOUTH_EAST }
 
@@ -58,6 +58,7 @@ class OpSubCircleQuery(private val query: Query) : Action {
             val component = state.block as? ICircleComponent ?: continue
             if (!component.canEnterFromDirection(enteredFrom, pos, state, world)) continue
             found.add(pos)
+            if (state.block is BlockNitwitDirectrix) continue
             component.possibleExitDirections(pos, state, world).forEach { dir ->
                 todo.add(pos.relative(dir) to dir)
             }

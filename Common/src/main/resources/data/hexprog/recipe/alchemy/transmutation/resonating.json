@@ -1,0 +1,11 @@
+{
+  "type": "hexprog:transmute",
+  "catalyst": {
+    "ingredient": {
+      "item": "minecraft:echo_shard"
+    }
+  },
+  "property": "resonating",
+  "dust": 1,
+  "tuning": "atan2(cross(in1 - impetus, catalyst - impetus).y, dot(in1 - impetus, catalyst - impetus))"
+}
